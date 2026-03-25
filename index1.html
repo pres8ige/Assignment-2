@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kaiwalya Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style1.css" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-dark" href="#home">Kaiwalya</a>
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      id="home"
+      class="hero-section text-center text-light d-flex align-items-center"
+    >
+      <div class="container">
+        <h1 class="display-4 fw-bold">Hi, I'm Kaiwalya</h1>
+        <p class="lead">Web Developer & Computer Engineer</p>
+        <div class="social-links mt-3">
+          <a
+            href="https://www.linkedin.com/in/kaiwalya-ladkhedkar-7082b9341/"
+            target="_blank"
+            class="btn btn-light me-2"
+          >
+            LinkedIn
+          </a>
+          <a
+            href="https://github.com/pres8ige"
+            target="_blank"
+            class="btn btn-light"
+          >
+            GitHub
+          </a>
+        </div>
+        <a href="#projects" class="btn btn-primary btn-lg mt-4">See My Work</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container py-5">
+      <h2 class="section-title text-center">About Me</h2>
+      <p class="text-center mt-3">
+        I’m a passionate developer focused on building responsive, modern web
+        applications. Skilled in front-end and back-end technologies.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="bg-light py-5">
+      <div class="container">
+        <h2 class="section-title text-center">Skills</h2>
+        <div class="row justify-content-center mt-4 g-3">
+          <div class="col-md-3 skill-box text-center">HTML & CSS</div>
+          <div class="col-md-3 skill-box text-center">JavaScript</div>
+          <div class="col-md-3 skill-box text-center">React</div>
+          <div class="col-md-3 skill-box text-center">Node.js</div>
+          <div class="col-md-3 skill-box text-center">Python</div>
+          <div class="col-md-3 skill-box text-center">SQL</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="container py-5">
+      <h2 class="section-title text-center">Projects</h2>
+      <div class="row g-4 mt-4">
+        <div class="col-md-4">
+          <div class="card project-card">
+            <div class="card-body">
+              <h5>Portfolio Website</h5>
+              <p>
+                Responsive modern portfolio site created with Bootstrap & CSS.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card project-card">
+            <div class="card-body">
+              <h5>Task Tracker App</h5>
+              <p>Full-stack task manager with REST API & React frontend.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card project-card">
+            <div class="card-body">
+              <h5>Blog Platform</h5>
+              <p>Secure blog system with user authentication and posts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container py-5">
+      <h2 class="section-title text-center">Contact Me</h2>
+      <p class="text-center">You can also find me on social networks:</p>
+      <div class="text-center mb-4">
+        <a
+          href="https://www.linkedin.com/in/kaiwalya-ladkhedkar-7082b9341/"
+          target="_blank"
+          class="btn btn-outline-dark me-2"
+          >LinkedIn</a
+        >
+        <a
+          href="https://github.com/pres8ige"
+          target="_blank"
+          class="btn btn-outline-dark"
+          >GitHub</a
+        >
+      </div>
+
+      <form class="row g-3 justify-content-center mt-3">
+        <div class="col-md-6">
+          <input type="text" class="form-control" placeholder="Your Name" />
+        </div>
+        <div class="col-md-6">
+          <input type="email" class="form-control" placeholder="Your Email" />
+        </div>
+        <div class="col-12">
+          <textarea
+            class="form-control"
+            rows="4"
+            placeholder="Your Message"
+          ></textarea>
+        </div>
+        <div class="col-12 text-center">
+          <button class="btn btn-primary px-4">Send Message</button>
+        </div>
+      </form>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

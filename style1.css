@@ -1,0 +1,50 @@
+/* Global */
+body {
+  font-family: "Segoe UI", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, #2a2d36, #4461ff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-section .btn {
+  font-weight: 500;
+}
+
+/* Section titles */
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #2a2d36;
+  margin-bottom: 15px;
+}
+
+/* Skill boxes */
+.skill-box {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  font-weight: 500;
+}
+
+/* Project cards */
+.project-card {
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Social button spacing */
+.social-links .btn {
+  margin-right: 10px;
+}
